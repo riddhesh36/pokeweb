@@ -1,0 +1,27 @@
+.display {
+    display: flex;
+    flex-wrap: wrap;
+    width: min-content;
+  }
+.d-none{
+    display: none;
+}
+input {
+  padding: 10px 25px !important;
+  border-radius: 5px;
+  border: 1px solid #dfdddd;
+  width: 400px !important;
+  text-align: left;
+  background-color: #fffefe;
+}
+#btnChange {
+  padding: 10px 45px !important;
+  border: none;
+  background: hsla(0, 90%, 49%, 1);
+  background: linear-gradient(180deg, hsla(0, 90%, 49%, 1) 0%, hsla(27, 98%, 53%, 1) 100%);
+  background: -moz-linear-gradient(180deg, hsla(0, 90%, 49%, 1) 0%, hsla(27, 98%, 53%, 1) 100%);
+  background: -webkit-linear-gradient(180deg, hsla(0, 90%, 49%, 1) 0%, hsla(27, 98%, 53%, 1) 100%);
+  filter: progid: DXImageTransform.Microsoft.gradient( startColorstr="#EE0D0D", endColorstr="#FC7A11", GradientType=1 );
+  border-radius: 4px;
+  color: white;
+}
